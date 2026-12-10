@@ -10,12 +10,6 @@ import com.zigythebird.playeranim.api.PlayerAnimationFactory;
 import com.zigythebird.playeranimcore.animation.layered.modifier.AbstractFadeModifier;
 import com.zigythebird.playeranimcore.easing.EasingType;
 import com.zigythebird.playeranimcore.enums.PlayState;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.Map;
-import java.util.Set;
-import java.util.function.Consumer;
-
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.AbstractClientPlayer;
 import net.minecraft.resources.Identifier;
@@ -28,6 +22,12 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
+import java.util.function.Consumer;
 
 public class Utils {
 
@@ -155,8 +155,9 @@ public class Utils {
         double submersionPercent = waterHeight / bodyHeight;
         var item = player.getMainHandItem();
         var offhandItem = player.getOffhandItem();
+        boolean usePressed = client.options.keyUse.isDown();
         Identifier animation = null;
-        if (client.mouseHandler.isRightPressed() && item.is(Items.BRUSH)) animation = Main.BRUSH_ANIMATION_ID;
+        if (usePressed && item.is(Items.BRUSH)) animation = Main.BRUSH_ANIMATION_ID;
         else if (player.hasEffect(MobEffects.LEVITATION)) animation = Main.LEVITATION_ANIMATION_ID;
         else if (player.hasEffect(MobEffects.SLOW_FALLING) && !player.onGround() && !player.getAbilities().flying) animation = Main.SLOW_FALLING_ANIMATION_ID;
         else if (player.isInWater() && submersionPercent > 0.5 && submersionPercent < 0.8) animation = Main.WATER_ANIMATION_ID;
@@ -165,7 +166,7 @@ public class Utils {
         sendSelectedAnimation(Main.EXTRA_LAYER_ID, animation);
 
         Identifier offhandAnimation = null;
-        if (client.mouseHandler.isRightPressed() && offhandItem.is(Items.BRUSH)) offhandAnimation = Main.BRUSH_OFFHAND_ANIMATION_ID;
+        if (usePressed && offhandItem.is(Items.BRUSH)) offhandAnimation = Main.BRUSH_OFFHAND_ANIMATION_ID;
         else if (offhandItem.is(BlockItemTags.LANTERNS.item())) offhandAnimation = Main.LANTERN_OFFHAND_ANIMATION_ID;
         else if (offhandItem.is(ItemTags.COMPASSES)) offhandAnimation = Main.COMPASS_OFFHAND_ANIMATION_ID;
         sendSelectedAnimation(Main.LANTERN_OFFHAND_LAYER_ID, offhandAnimation);
