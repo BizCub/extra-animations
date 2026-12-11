@@ -6,8 +6,7 @@ multiloader {
         addDependency(
             dependency = "maven.modrinth:player-animation-library:${getDep("player-animation-library")}",
             isPublishDepEnabled = true,
-            isPublishDepRequired = true,
-            publishProjectId = "player-animation-library"
+            isPublishDepRequired = true
         )
 
         if (isFabric) {
