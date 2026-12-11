@@ -1,4 +1,4 @@
-package io.github.bizcub.extraAnimations.platform;
+package io.github.bizcub.extraAnimations.neoforge;
 
 import io.github.bizcub.extraAnimations.Main;
 import io.github.bizcub.extraAnimations.client.Utils;

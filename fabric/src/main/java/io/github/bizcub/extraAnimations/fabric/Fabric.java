@@ -1,4 +1,4 @@
-package io.github.bizcub.extraAnimations.platform;
+package io.github.bizcub.extraAnimations.fabric;
 
 import io.github.bizcub.extraAnimations.network.AnimationPayloadC2S;
 import io.github.bizcub.extraAnimations.network.AnimationPayloadS2C;
