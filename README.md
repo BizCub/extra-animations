@@ -1,59 +1,71 @@
-# Extra Animations
+## Extra Animations
 
-This mod aims to supplement and improve the vanilla animations in third-person gameplay. Some animation examples are shown below.
+Hold a compass in one hand and a lantern in the other, then switch to third person to see both poses at once. Extra Animations also changes how your character throws items, wades through water and reacts to fire damage.
 
-[![Buy Me a Coffee at ko-fi.com](https://i.postimg.cc/SQ5ZLKg5/support-me-on-kofi-beige.png)](https://ko-fi.com/X8X71FI3YO)
+In multiplayer, the server syncs the animations so other players can see them too.
 
-## Lantern
+## Hand animations
 
-Activated by holding lanterns
+Lanterns, compasses, brushes and throwable items all work in either hand.
+
+### Lantern
 
 ![Lantern](https://i.postimg.cc/pT8X97zp/lantern.gif)
 
-## Compass
-
-Activated by holding compasses
+### Compass
 
 ![Compass](https://i.postimg.cc/yN1hN9Gx/compass.gif)
 
-## Throw
+### Throwing items
 
-Activated when throwing projectiles
+The throwing animation plays for snowballs, eggs, ender pearls, eyes of ender, wind charges, splash and lingering potions, and bottles o' enchanting.
 
 ![Throw](https://i.postimg.cc/dQb8ygfb/throw.gif)
 
-## Brush
+### Brushing
 
-Activated by using a brush
+Hold **Use Item** with a brush in either hand to keep brushing.
 
 ![Brush](https://i.postimg.cc/SswzczZp/brush.gif)
 
-## Magma
+## Player reactions
 
-Activates when taking fire damage
+### Fire damage
+
+Your character reacts to fire damage, including damage from standing on magma blocks.
 
 ![Magma](https://i.postimg.cc/d32DdNk3/magma.gif)
 
-## Levitation
+### Finding a diamond
 
-Activates when receiving the levitation effect
-
-![Levitation](https://i.postimg.cc/15Kf3T1L/levitation.gif)
-
-## Item
-
-Activates when you first receive a diamond
+This animation plays the first time you have a diamond in your inventory after launching Minecraft.
 
 ![Item](https://i.postimg.cc/rp56qBvk/item.gif)
 
-## Water
+## Movement
 
-Activates when the player is submerged in water up to their head
+### Wading
+
+The wading animation plays when the water is roughly waist to chest deep.
 
 ![Water](https://i.postimg.cc/Gt7VMdsW/water.gif)
 
-## Slow Falling
+### Levitation
 
-Activates when receiving the slow falling effect
+![Levitation](https://i.postimg.cc/15Kf3T1L/levitation.gif)
+
+### Slow Falling
+
+This animation plays while you're in the air with Slow Falling, unless you're flying.
 
 ![Slow Falling](https://i.postimg.cc/RVY2KCm3/slow-falling.gif)
+
+<!-- BEGIN: support -->
+
+## Support
+
+If you enjoy my projects, consider supporting their development!
+
+[![Support me on Ko-fi](https://i.postimg.cc/SQ5ZLKg5/support-me-on-kofi-beige.png)](https://ko-fi.com/X8X71FI3YO)
+
+<!-- END: support -->
